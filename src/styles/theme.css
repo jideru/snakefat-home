@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+  --color-primary-dark: #4b2e13;
+  --color-darker: #2a1500;
+  --color-mid: #6b4c1b;
+  --color-light: #7a5630;
+  --color-bg-main: #f2ece0;
+  --color-bg-card: #fffaf2;
+  --color-border: #c8aa80;
+  --color-border-light: #e0cba8;
+  --color-accent: #ffe7a0;
+  --color-accent-bg: #f9f2e3;
+
+  --font-adventure: 'Pirata One', cursive, fantasy, serif;
+  --font-body: 'IM Fell English', Georgia, serif;
+
+  --radius-major: 14px;
+  --radius-section: 8px;
+  --radius-small: 6px;
+
+  --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 6px 18px rgba(0, 0, 0, 0.18);
+  --shadow-deep: 0 6px 32px rgba(0, 0, 0, 0.22);
+
+  --spacing-base: 14px;
+  --spacing-large: 18px;
+  --spacing-gap: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background-color: var(--color-bg-main);
+  color: var(--color-darker);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+/* Parchment noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

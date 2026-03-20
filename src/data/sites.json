@@ -1,0 +1,24 @@
+{
+  "title": "Snakefat",
+  "tagline": "Snakefat!",
+  "description": "A small hub where adventurers can get their first leg.",
+  "shield": "/assets/images/snakefat-shield.png",
+  "sites": [
+    {
+      "id": "adventurers-ale",
+      "title": "The Adventurer's Ale",
+      "description": "A location for your party to rest, purchase rumors and maps, or hire retainers and hirelings.",
+      "url": "https://snakefat-tavern.vercel.app/",
+      "image": "/assets/images/snakefat-tavern.png",
+      "tag": "Tavern"
+    },
+    {
+      "id": "snakefat-insider",
+      "title": "The Snakefat Insider",
+      "description": "Bringing you the news about our locals in and out of Snakefat!",
+      "url": "https://snakefat-insider.vercel.app/",
+      "image": "/assets/images/snakefat-insider.png",
+      "tag": "News"
+    }
+  ]
+}

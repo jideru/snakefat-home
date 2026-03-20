@@ -1,0 +1,34 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  background: var(--color-bg-main);
+}
+
+.shieldHero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 56px 24px 40px;
+}
+
+.shieldImg {
+  width: clamp(220px, 42vmin, 380px);
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.shieldTitle {
+  font-family: var(--font-adventure);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  color: var(--color-primary-dark);
+  letter-spacing: 0.08em;
+  text-align: center;
+}
