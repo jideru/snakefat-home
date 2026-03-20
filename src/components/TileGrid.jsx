@@ -12,7 +12,7 @@ export default function TileGrid({ sites }) {
     <section className={styles.section}>
       <div className={styles.sectionHeader}>
         <span>⚔</span>
-        <span>Destinations</span>
+        <span>Visit</span>
         <span>⚔</span>
       </div>
 
