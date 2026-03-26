@@ -10,12 +10,6 @@ export default function TileGrid({ sites }) {
 
   return (
     <section className={styles.section}>
-      <div className={styles.sectionHeader}>
-        <span>⚔</span>
-        <span>Visit</span>
-        <span>⚔</span>
-      </div>
-
       <div className={styles.grid}>
         {sites.map((site) => (
           <SiteTile key={site.id} site={site} />

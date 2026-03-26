@@ -38,10 +38,6 @@ export default function SiteTile({ site }) {
         <h2 className={styles.title}>{title}</h2>
         <div className={styles.divider} />
         <p className={styles.description}>{description}</p>
-        <div className={styles.enterBtn}>
-          <span>Enter</span>
-          <span className={styles.arrow}>⟶</span>
-        </div>
       </div>
     </article>
   );

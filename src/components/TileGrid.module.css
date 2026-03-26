@@ -1,32 +1,13 @@
 .section {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 36px 24px 60px;
-}
-
-.sectionHeader {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  justify-content: center;
-  font-family: var(--font-adventure);
-  font-size: 0.8rem;
-  letter-spacing: 0.2em;
-  color: var(--color-mid);
-  text-transform: uppercase;
-  margin-bottom: 28px;
-}
-
-.sectionHeader span:first-child,
-.sectionHeader span:last-child {
-  color: var(--color-border);
-  font-size: 1rem;
+  width: 100%;
+  padding: 8px 24px 60px;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(4, minmax(0, 340px));
+  gap: 8px;
+  justify-content: center;
 }
 
 .empty {

@@ -19,6 +19,14 @@
       "url": "https://snakefat-insider.vercel.app/",
       "image": "/assets/images/snakefat-insider.png",
       "tag": "News"
+    },
+    {
+      "id": "snakefat-map",
+      "title": "The Snakefat Map",
+      "description": "The map with all the locations in and around Snakefat!",
+      "url": "https://snakefat-map.vercel.app/",
+      "image": "/assets/images/snakefat_map_empty.png",
+      "tag": "Maps"
     }
   ]
 }

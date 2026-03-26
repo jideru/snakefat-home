@@ -7,6 +7,10 @@
 .main {
   flex: 1;
   background: var(--color-bg-main);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .shieldHero {
@@ -14,8 +18,8 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 20px;
-  padding: 56px 24px 40px;
+  gap: 12px;
+  padding: 24px 24px 20px;
 }
 
 .shieldImg {
